@@ -1,8 +1,8 @@
-# BlockBunker_Umbrel
+# BlockBunker for Umbrel
 
 ![BlockBunker vault setup screen (demo recovery key)](docs/vault-setup.png)
 
-BlockBunker for Umbrel is a self-hosted, local-first personal finance and crypto portfolio tracker running directly on your home server. By deploying it on Umbrel, you eliminate reliance on third-party cloud dashboards—keeping your wallet addresses, balances, and transaction history completely private on your own hardware.
+BlockBunker for Umbrel runs the BlockBunker crypto vault on your own Umbrel home server. It keeps track of wallet seed phrases, public addresses and mining rig logins, with no outside servers or accounts. You open it from any browser on your home network, and nothing is uploaded anywhere.
 
 ## Install on Umbrel
 
